@@ -28,9 +28,13 @@
 
 ---
 
-Final-year Software Engineering student at the University of Novi Sad (FTN). I like backend engineering, architecture and the cloud, and most of all the infrastructure that keeps things running.
+Final-year Software Engineering student at the University of Novi Sad (FTN). I like owning a feature all the way through: the database, the API, the screen people click on, and the cloud it runs in.
 
-It started with game servers, close to a decade ago, on Raspberry Pis and old Windows boxes. Today it's a self-hosted Linux setup behind a Cloudflare Tunnel, with DDoS protection and firewall rules I actually understand. At work and in my own projects, it's Terraform, containers and AWS.
+**Full stack.** The backend is home, mostly C# with .NET and Java with Spring Boot. I care about clean architecture, auth done properly and services that stay up when something else fails. On the frontend I build with React and TypeScript, or Blazor when I want to stay in C#.
+
+**Cloud.** I've worked with both AWS and Azure, and I like having all of my infrastructure in Terraform.
+
+**Self-hosting.** It all started with game servers, close to a decade ago, on Raspberry Pis and old Windows boxes. Today it's my own Debian server behind a Cloudflare Tunnel, with firewall rules I actually understand.
 
 ### 🔧 Working with
 
